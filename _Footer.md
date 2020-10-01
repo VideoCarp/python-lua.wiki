@@ -1,1 +1,1 @@
-Information not found? See README.md or ask in the discord server.
+Information not found? See README.md or ask in the [discord server](https://discord.gg/5zGVZ6f).

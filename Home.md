@@ -8,25 +8,29 @@ Reading Format: <code>"trigger": "replacement"</code><br>
 <code>trigger</code> is the thing written.<br>
 Eg: <code>True</code> transpiles into `true` in all cases.
 For example, <code>tTrue</code> becomes <code>ttrue</code><br>
-<code>
+
+<br>
+
+```json
       "True": "true"
       "False": "false"
-      "#end": "end"<br>
-      "#class": "}"<br>
-      "def": "local function"<br>
-      "None": "nil"<br>
-      "str(": "tostring("<br>
-      "int(": "tonumber("<br>
-      "!=": "~="<br>
-      "#": "--"<br>
-      "eval(": "loadstring("<br>
-      "exec(": "loadstring("<br>
-      " + ": " .. "<br>
-      "elif": "elseif"<br>
-      "time.sleep(": "wait("<br>
-      "random.randint(": "math.random("<br>
-      "random.randrange(": "math.random("<br>
-</code>
+      "#end": "end"
+      "#class": "}"
+      "def": "local function"
+      "None": "nil"
+      "str(": "tostring("
+      "int(": "tonumber("
+      "!=": "~="
+      "#": "--"
+      "eval(": "loadstring("
+      "exec(": "loadstring("
+      " + ": " .. "
+      "elif": "elseif"
+      "time.sleep(": "wait("
+      "random.randint(": "math.random("
+      "random.randrange(": "math.random("
+```
+
 </details>
 
 <details>

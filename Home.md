@@ -28,7 +28,8 @@ For example, <code>tTrue</code> becomes <code>ttrue</code><br>
       "elif": "elseif"
       "time.sleep(": "wait("
       "random.randint(": "math.random("
-      "random.randrange(": "math.random("
+      "random.randrange(": "math.random(",
+      ".replace(": ":gsub("
 ```
 
 </details>
@@ -56,3 +57,5 @@ If `trigger` in a line:<br>
 `max(` and `)`: Replaces `max(` with `math.max(`<br>
 
 `min(` and `)`: Replaces `min(` with `math.min(`<br>
+
+`for` and `:`: Replace `:` in line with ` do`

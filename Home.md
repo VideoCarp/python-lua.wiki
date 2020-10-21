@@ -29,7 +29,8 @@ For example, <code>tTrue</code> becomes <code>ttrue</code><br>
       "time.sleep(": "wait("
       "random.randint(": "math.random("
       "random.randrange(": "math.random(",
-      ".replace(": ":gsub("
+      ".replace(": ":gsub(",
+      ".format(": ":format("
 ```
 
 </details>
